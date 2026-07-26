@@ -1,0 +1,58 @@
+import turtle
+
+# Set up screen
+screen = turtle.Screen()
+screen.bgcolor("skyblue")
+screen.title("My Turtle Graphic")
+
+# Create turtle
+t = turtle.Turtle()
+t.speed(5)
+
+# Function to draw a filled circle
+def draw_circle(color, x, y, radius):
+    t.penup()
+    t.goto(x, y - radius)  # Adjust starting point
+    t.pendown()
+    t.begin_fill()
+    t.fillcolor(color)
+    t.circle(radius)
+    t.end_fill()
+    t.penup()
+
+# Function to draw a filled square
+def draw_square(color, x, y, size):
+    t.penup()
+    t.goto(x, y)
+    t.pendown()
+    t.begin_fill()
+    t.fillcolor(color)
+    for _ in range(4):
+        t.forward(size)
+        t.right(90)
+    t.end_fill()
+    t.penup()
+
+# Draw sun
+draw_circle("yellow", 200, 150, 50)
+
+# Draw waves (blue circles)
+for i in range(-300, 301, 60):
+    draw_circle("blue", i, -100, 30)
+
+# Draw grass (green rectangles)
+for i in range(-300, 301, 40):
+    draw_square("green", i, -200, 20)
+
+# Draw a simple house
+draw_square("red", -50, -50, 100)
+draw_square("brown", -40, -10, 20)  # door
+
+# Write text
+t.goto(-150, 200)
+t.pendown()
+t.color("white")
+t.write("My Turtle Scene", font=("Arial", 24, "bold"))
+
+t.hideturtle()
+turtle.done()

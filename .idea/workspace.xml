@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="af7fc2b2-082d-4e9b-8196-cd6f8d34f6e5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Python-sfcc.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AddressBookApp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DictionariesandSets/DictionariesandSets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/EvenOdd/oddevenrandomprogram.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Final-Exam/ShoppingList.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Hello.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Petclass.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Pycharm/TuititionGraph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonTurtle-Forloops/heart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonTurtle-Forloops/spiral_circle_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonTurtle-Forloops/spiral_circles-1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RandomNumberFileWriter-Reader/RandomNumberFileReader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RandomNumberFileWriter-Reader/RandomNumberFileReaderError.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RandomNumberFileWriter-Reader/RandomNumberFileWriter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RandomWalk/RandomWalk.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Rectangle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RockPaperScissorsG/RockPaperSciGame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/RockPaperScissorsG/try.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Spiral-2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/StandarDeviation/StandarDeviation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SumofNumbers/SumofNumbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Taxes-program/taxprogram-imp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TheLotteryNumberG/TheLotteryNumberG.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TuitionIncrease/TuitionIncrease.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frecuency.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/randomTurtlee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testpythonfunctions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/turtle-1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/turtle-2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/turtle-project1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/turtle-scene.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/turtlefunc.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3ALmn1OGMrIlt4u7zkkGSNvSgCk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.ConicSections.executor": "Run",
+    "Python.DictionariesandSets.executor": "Run",
+    "Python.OddEvenProgram.executor": "Run",
+    "Python.OddEvenRandomProgram.executor": "Run",
+    "Python.Petclass.executor": "Run",
+    "Python.ProcurementSystem.executor": "Run",
+    "Python.RandomNumberFileReader (1).executor": "Run",
+    "Python.RandomNumberFileReader (2).executor": "Run",
+    "Python.RandomNumberFileReader.executor": "Run",
+    "Python.RandomNumberFileReaderError.executor": "Run",
+    "Python.RandomNumberFileWriter.executor": "Run",
+    "Python.RandomWalk.executor": "Run",
+    "Python.Rectangle.executor": "Run",
+    "Python.RockPaperSciGame.executor": "Run",
+    "Python.ShoppingList.executor": "Run",
+    "Python.ShowMeASine.executor": "Run",
+    "Python.StandarDeviation.executor": "Run",
+    "Python.SumofNumbers.executor": "Run",
+    "Python.TheLotteryNumberG.executor": "Run",
+    "Python.TuitionIncrease.executor": "Run",
+    "Python.TuititionGraph.executor": "Run",
+    "Python.acme_dryer.executor": "Run",
+    "Python.add_coffee_record.executor": "Run",
+    "Python.bad_local.executor": "Run",
+    "Python.bellCurve.executor": "Run",
+    "Python.birds.executor": "Run",
+    "Python.change_me.executor": "Run",
+    "Python.circle.executor": "Run",
+    "Python.coin_toss.executor": "Run",
+    "Python.commission_rate.executor": "Run",
+    "Python.dataPoints.executor": "Run",
+    "Python.delete_coffee_record.executor": "Run",
+    "Python.display_file.executor": "Run",
+    "Python.display_file2.executor": "Run",
+    "Python.division.executor": "Run",
+    "Python.division2.executor": "Run",
+    "Python.file_read.executor": "Run",
+    "Python.gross_pay1.executor": "Run",
+    "Python.gross_pay2.executor": "Run",
+    "Python.heart.executor": "Run",
+    "Python.line_read.executor": "Run",
+    "Python.modify_coffee_records.executor": "Run",
+    "Python.oddevenrandomprogram.executor": "Run",
+    "Python.randomTurtle.executor": "Run",
+    "Python.randomTurtlee.executor": "Run",
+    "Python.read_emp_records.executor": "Run",
+    "Python.read_numbers.executor": "Run",
+    "Python.read_running_times.executor": "Run",
+    "Python.read_sales.executor": "Run",
+    "Python.read_sales2.executor": "Run",
+    "Python.sales_report1.executor": "Run",
+    "Python.sales_report2.executor": "Run",
+    "Python.sales_report3.executor": "Run",
+    "Python.save_emp_records.executor": "Run",
+    "Python.standard_deviation.executor": "Run",
+    "Python.taxprogram-imp.executor": "Run",
+    "Python.tipsVisual.executor": "Run",
+    "Python.try.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4c141bd692a7-e2d783800521-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.26927.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="af7fc2b2-082d-4e9b-8196-cd6f8d34f6e5" name="Changes" comment="" />
+      <created>1772380387966</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772380387966</updated>
+    </task>
+    <servers />
+  </component>
+</project>
